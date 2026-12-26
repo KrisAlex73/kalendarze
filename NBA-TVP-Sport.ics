@@ -9,39 +9,31 @@ X-WR-CALNAME:NBA w TVP Sport
 X-WR-TIMEZONE:Europe/Warsaw
 BEGIN:VEVENT
 UID:nba-tvpsport-202627-01@kalendarz
-DTSTAMP:20261226T134208Z
+DTSTAMP:20261226T134518Z
+SEQUENCE:1
 DTSTART:20261225T170000Z
 DTEND:20261225T193000Z
-SUMMARY:🏀 New York Knicks – San Antonio Spurs
+SUMMARY:🏀 New York Knicks – San Antonio Spurs 91:93
 LOCATION:TVP Sport
-DESCRIPTION:Transmisja: TVP Sport\, TVPSPORT.PL i aplikacja TVP Sport. Pl
- an może się zmienić.
+DESCRIPTION:Wynik: 91:93\nTransmisja: TVP Sport\, TVPSPORT.PL i aplikacja
+  TVP Sport. Plan może się zmienić.
 URL:https://sport.tvp.pl/95842114/nba-202627-jakie-mecze-pokazemy-w-tvp-p
  lan-transmisji
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:New York Knicks – San Antonio Spurs za 30 minut
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-tvpsport-202627-02@kalendarz
-DTSTAMP:20261226T134208Z
+DTSTAMP:20261226T134518Z
+SEQUENCE:1
 DTSTART:20261225T220000Z
 DTEND:20261226T003000Z
-SUMMARY:🏀 Los Angeles Lakers – Philadelphia 76ers
+SUMMARY:🏀 Los Angeles Lakers – Philadelphia 76ers 104:126
 LOCATION:TVP Sport
-DESCRIPTION:Transmisja: TVP Sport\, TVPSPORT.PL i aplikacja TVP Sport. Pl
- an może się zmienić.
+DESCRIPTION:Wynik: 104:126\nTransmisja: TVP Sport\, TVPSPORT.PL i aplikac
+ ja TVP Sport. Plan może się zmienić.
 URL:https://sport.tvp.pl/95842114/nba-202627-jakie-mecze-pokazemy-w-tvp-p
  lan-transmisji
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Los Angeles Lakers – Philadelphia 76ers za 30 minut
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-tvpsport-202627-03@kalendarz
