@@ -1,0 +1,244 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NBA TVP Sport//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-CALNAME:NBA w TVP Sport
+X-WR-TIMEZONE:Europe/Warsaw
+BEGIN:VEVENT
+UID:nba-tvpsport-202627-01@kalendarz
+DTSTAMP:20261226T134208Z
+DTSTART:20261225T170000Z
+DTEND:20261225T193000Z
+SUMMARY:🏀 New York Knicks – San Antonio Spurs
+LOCATION:TVP Sport
+DESCRIPTION:Transmisja: TVP Sport\, TVPSPORT.PL i aplikacja TVP Sport. Pl
+ an może się zmienić.
+URL:https://sport.tvp.pl/95842114/nba-202627-jakie-mecze-pokazemy-w-tvp-p
+ lan-transmisji
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:New York Knicks – San Antonio Spurs za 30 minut
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-tvpsport-202627-02@kalendarz
+DTSTAMP:20261226T134208Z
+DTSTART:20261225T220000Z
+DTEND:20261226T003000Z
+SUMMARY:🏀 Los Angeles Lakers – Philadelphia 76ers
+LOCATION:TVP Sport
+DESCRIPTION:Transmisja: TVP Sport\, TVPSPORT.PL i aplikacja TVP Sport. Pl
+ an może się zmienić.
+URL:https://sport.tvp.pl/95842114/nba-202627-jakie-mecze-pokazemy-w-tvp-p
+ lan-transmisji
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Los Angeles Lakers – Philadelphia 76ers za 30 minut
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-tvpsport-202627-03@kalendarz
+DTSTAMP:20261226T134208Z
+DTSTART:20261227T203000Z
+DTEND:20261227T230000Z
+SUMMARY:🏀 Houston Rockets – Oklahoma City Thunder
+LOCATION:TVP Sport
+DESCRIPTION:Transmisja: TVP Sport\, TVPSPORT.PL i aplikacja TVP Sport. Pl
+ an może się zmienić.
+URL:https://sport.tvp.pl/95842114/nba-202627-jakie-mecze-pokazemy-w-tvp-p
+ lan-transmisji
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Houston Rockets – Oklahoma City Thunder za 30 minut
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-tvpsport-202627-04@kalendarz
+DTSTAMP:20261226T134208Z
+DTSTART:20261231T180000Z
+DTEND:20261231T203000Z
+SUMMARY:🏀 Charlotte Hornets – San Antonio Spurs
+LOCATION:TVP Sport
+DESCRIPTION:Transmisja: TVP Sport\, TVPSPORT.PL i aplikacja TVP Sport. Pl
+ an może się zmienić.
+URL:https://sport.tvp.pl/95842114/nba-202627-jakie-mecze-pokazemy-w-tvp-p
+ lan-transmisji
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Charlotte Hornets – San Antonio Spurs za 30 minut
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-tvpsport-202627-05@kalendarz
+DTSTAMP:20261226T134208Z
+DTSTART:20270102T220000Z
+DTEND:20270103T003000Z
+SUMMARY:🏀 Denver Nuggets – New York Knicks
+LOCATION:TVP Sport
+DESCRIPTION:Transmisja: TVP Sport\, TVPSPORT.PL i aplikacja TVP Sport. Pl
+ an może się zmienić.
+URL:https://sport.tvp.pl/95842114/nba-202627-jakie-mecze-pokazemy-w-tvp-p
+ lan-transmisji
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Denver Nuggets – New York Knicks za 30 minut
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-tvpsport-202627-06@kalendarz
+DTSTAMP:20261226T134208Z
+DTSTART:20270108T030000Z
+DTEND:20270108T053000Z
+SUMMARY:🏀 Los Angeles Lakers – Boston Celtics
+LOCATION:TVP Sport
+DESCRIPTION:Noc z czwartku na piątek. Transmisja: TVP Sport\, TVPSPORT.P
+ L i aplikacja TVP Sport. Plan może się zmienić.
+URL:https://sport.tvp.pl/95842114/nba-202627-jakie-mecze-pokazemy-w-tvp-p
+ lan-transmisji
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Los Angeles Lakers – Boston Celtics za 30 minut
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-tvpsport-202627-07@kalendarz
+DTSTAMP:20261226T134208Z
+DTSTART:20270110T200000Z
+DTEND:20270110T223000Z
+SUMMARY:🏀 Atlanta Hawks – San Antonio Spurs
+LOCATION:TVP Sport
+DESCRIPTION:Transmisja: TVP Sport\, TVPSPORT.PL i aplikacja TVP Sport. Pl
+ an może się zmienić.
+URL:https://sport.tvp.pl/95842114/nba-202627-jakie-mecze-pokazemy-w-tvp-p
+ lan-transmisji
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Atlanta Hawks – San Antonio Spurs za 30 minut
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-tvpsport-202627-08@kalendarz
+DTSTAMP:20261226T134208Z
+DTSTART:20270114T190000Z
+DTEND:20270114T213000Z
+SUMMARY:🏀 San Antonio Spurs – New Orleans Pelicans
+LOCATION:TVP Sport
+DESCRIPTION:Mecz w Paryżu. Transmisja: TVP Sport\, TVPSPORT.PL i aplikac
+ ja TVP Sport. Plan może się zmienić.
+URL:https://sport.tvp.pl/95842114/nba-202627-jakie-mecze-pokazemy-w-tvp-p
+ lan-transmisji
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:San Antonio Spurs – New Orleans Pelicans za 30 minut
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-tvpsport-202627-09@kalendarz
+DTSTAMP:20261226T134208Z
+DTSTART:20270117T153000Z
+DTEND:20270117T180000Z
+SUMMARY:🏀 New Orleans Pelicans – San Antonio Spurs
+LOCATION:TVP Sport
+DESCRIPTION:Mecz w Manchesterze. Transmisja: TVP Sport\, TVPSPORT.PL i ap
+ likacja TVP Sport. Plan może się zmienić.
+URL:https://sport.tvp.pl/95842114/nba-202627-jakie-mecze-pokazemy-w-tvp-p
+ lan-transmisji
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:New Orleans Pelicans – San Antonio Spurs za 30 minut
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-tvpsport-202627-10@kalendarz
+DTSTAMP:20261226T134208Z
+DTSTART:20270122T003000Z
+DTEND:20270122T030000Z
+SUMMARY:🏀 Boston Celtics – Philadelphia 76ers
+LOCATION:TVP Sport
+DESCRIPTION:Noc z czwartku na piątek. Transmisja: TVP Sport\, TVPSPORT.P
+ L i aplikacja TVP Sport. Plan może się zmienić.
+URL:https://sport.tvp.pl/95842114/nba-202627-jakie-mecze-pokazemy-w-tvp-p
+ lan-transmisji
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Boston Celtics – Philadelphia 76ers za 30 minut
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-tvpsport-202627-11@kalendarz
+DTSTAMP:20261226T134208Z
+DTSTART:20270124T210000Z
+DTEND:20270124T233000Z
+SUMMARY:🏀 Los Angeles Lakers – Washington Wizards
+LOCATION:TVP Sport
+DESCRIPTION:Transmisja: TVP Sport\, TVPSPORT.PL i aplikacja TVP Sport. Pl
+ an może się zmienić.
+URL:https://sport.tvp.pl/95842114/nba-202627-jakie-mecze-pokazemy-w-tvp-p
+ lan-transmisji
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Los Angeles Lakers – Washington Wizards za 30 minut
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-tvpsport-202627-12@kalendarz
+DTSTAMP:20261226T134208Z
+DTSTART:20270129T023000Z
+DTEND:20270129T050000Z
+SUMMARY:🏀 Milwaukee Bucks – Miami Heat
+LOCATION:TVP Sport
+DESCRIPTION:Noc z czwartku na piątek. Transmisja: TVP Sport\, TVPSPORT.P
+ L i aplikacja TVP Sport. Plan może się zmienić.
+URL:https://sport.tvp.pl/95842114/nba-202627-jakie-mecze-pokazemy-w-tvp-p
+ lan-transmisji
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Milwaukee Bucks – Miami Heat za 30 minut
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nba-tvpsport-202627-13@kalendarz
+DTSTAMP:20261226T134208Z
+DTSTART:20270130T200000Z
+DTEND:20270130T223000Z
+SUMMARY:🏀 Oklahoma City Thunder – Denver Nuggets
+LOCATION:TVP Sport
+DESCRIPTION:Transmisja: TVP Sport\, TVPSPORT.PL i aplikacja TVP Sport. Pl
+ an może się zmienić.
+URL:https://sport.tvp.pl/95842114/nba-202627-jakie-mecze-pokazemy-w-tvp-p
+ lan-transmisji
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Oklahoma City Thunder – Denver Nuggets za 30 minut
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
