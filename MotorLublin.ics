@@ -715,4 +715,19 @@ DESCRIPTION:🚌 Lech – Motor (34. kol.\, godz. orient.)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2728-przypomnienie@motorlublin.eu
+DTSTAMP:20261226T134711Z
+DTSTART:20270706T160000Z
+DTEND:20270706T161500Z
+SUMMARY:📅 Nowy sezon: przygotuj kalendarz Motoru 2027/28
+DESCRIPTION:Napisz do Claude: „przygotuj kalendarz Motoru na sezon 2027/2
+ 8”.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📅 Nowy sezon: przygotuj kalendarz Motoru 2027/28
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
