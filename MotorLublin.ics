@@ -1,0 +1,718 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Motor Lublin//Terminarz 2026-2027//PL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+X-WR-CALNAME:Motor Lublin 2026/2027
+X-WR-TIMEZONE:Europe/Warsaw
+X-WR-CALDESC:Terminarz Motoru Lublin – Ekstraklasa i Puchar Polski\, sezo
+ n 2026/2027
+BEGIN:VTIMEZONE
+TZID:Europe/Warsaw
+BEGIN:STANDARD
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=10
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=3
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:motorlublin-2627-k01@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🚌 Widzew – Motor 2:2 (1. kol.)
+DTSTART;TZID=Europe/Warsaw:20260726T173000
+DTEND;TZID=Europe/Warsaw:20260726T193000
+LOCATION:Stadion Widzewa Łódź\, al. Piłsudskiego 138\, 92-230 Łódź
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 1. kolejka\nWidzew Łódź – Motor Lub
+ lin\nWyjazd\nStadion: Stadion Widzewa Łódź\, al. Piłsudskiego 138\, 92
+ -230 Łódź\nWynik: 2:2\nMapa: https://maps.apple.com/?address=al.%20Pi%C
+ 5%82sudskiego%20138%2C%2092-230%20%C5%81%C3%B3d%C5%BA
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k02@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🏠 Motor – Jagiellonia 1:2 (2. kol.)
+DTSTART;TZID=Europe/Warsaw:20260731T203000
+DTEND;TZID=Europe/Warsaw:20260731T223000
+LOCATION:Motor Lublin Arena\, Stadionowa 1\, 20-405 Lublin
+GEO:51.2324;22.5573
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 2. kolejka\nMotor Lublin – Jagiellonia
+  Białystok\nMecz u siebie\nStadion: Motor Lublin Arena\, Stadionowa 1\, 2
+ 0-405 Lublin\nWynik: 1:2\nMapa: https://maps.apple.com/?address=Stadionowa
+ %201%2C%2020-405%20Lublin
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k03@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🚌 Pogoń – Motor 3:1 (3. kol.)
+DTSTART;TZID=Europe/Warsaw:20260808T173000
+DTEND;TZID=Europe/Warsaw:20260808T193000
+LOCATION:Stadion Miejski im. Floriana Krygiera\, Karłowicza 28\, 71-899 Sz
+ czecin
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 3. kolejka\nPogoń Szczecin – Motor Lu
+ blin\nWyjazd\nStadion: Stadion Miejski im. Floriana Krygiera\, Karłowicza
+  28\, 71-899 Szczecin\nWynik: 3:1\nMapa: https://maps.apple.com/?address=K
+ ar%C5%82owicza%2028%2C%2071-899%20Szczecin
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k04@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🏠 Motor – GKS Katowice 1:0 (4. kol.)
+DTSTART;TZID=Europe/Warsaw:20260816T144500
+DTEND;TZID=Europe/Warsaw:20260816T164500
+LOCATION:Motor Lublin Arena\, Stadionowa 1\, 20-405 Lublin
+GEO:51.2324;22.5573
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 4. kolejka\nMotor Lublin – GKS Katowic
+ e\nMecz u siebie\nStadion: Motor Lublin Arena\, Stadionowa 1\, 20-405 Lubl
+ in\nWynik: 1:0\nMapa: https://maps.apple.com/?address=Stadionowa%201%2C%20
+ 20-405%20Lublin
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k05@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🚌 Korona – Motor 1:1 (5. kol.)
+DTSTART;TZID=Europe/Warsaw:20260822T144500
+DTEND;TZID=Europe/Warsaw:20260822T164500
+LOCATION:Exbud Arena\, Ściegiennego 8\, 25-033 Kielce
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 5. kolejka\nKorona Kielce – Motor Lubl
+ in\nWyjazd\nStadion: Exbud Arena\, Ściegiennego 8\, 25-033 Kielce\nWynik:
+  1:1\nMapa: https://maps.apple.com/?address=%C5%9Aciegiennego%208%2C%2025-
+ 033%20Kielce
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k06@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🏠 Motor – Piast 0:2 (6. kol.)
+DTSTART;TZID=Europe/Warsaw:20260829T144500
+DTEND;TZID=Europe/Warsaw:20260829T164500
+LOCATION:Motor Lublin Arena\, Stadionowa 1\, 20-405 Lublin
+GEO:51.2324;22.5573
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 6. kolejka\nMotor Lublin – Piast Gliwi
+ ce\nMecz u siebie\nStadion: Motor Lublin Arena\, Stadionowa 1\, 20-405 Lub
+ lin\nWynik: 0:2\nMapa: https://maps.apple.com/?address=Stadionowa%201%2C%2
+ 020-405%20Lublin
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-pp1@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🏠 Motor – Legia 3:0 (PP\, 1/32)
+DTSTART;TZID=Europe/Warsaw:20260901T203000
+DTEND;TZID=Europe/Warsaw:20260901T223000
+LOCATION:Motor Lublin Arena\, Stadionowa 1\, 20-405 Lublin
+GEO:51.2324;22.5573
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:STS Puchar Polski – 1/32 finału\nMotor Lublin – Legia Wars
+ zawa\nMecz u siebie\nStadion: Motor Lublin Arena\, Stadionowa 1\, 20-405 L
+ ublin\nWynik: 3:0\nAwans Motoru\nMapa: https://maps.apple.com/?address=Sta
+ dionowa%201%2C%2020-405%20Lublin
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k07@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🏠 Motor – Legia 2:3 (7. kol.)
+DTSTART;TZID=Europe/Warsaw:20260905T201500
+DTEND;TZID=Europe/Warsaw:20260905T221500
+LOCATION:Motor Lublin Arena\, Stadionowa 1\, 20-405 Lublin
+GEO:51.2324;22.5573
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 7. kolejka\nMotor Lublin – Legia Warsz
+ awa\nMecz u siebie\nStadion: Motor Lublin Arena\, Stadionowa 1\, 20-405 Lu
+ blin\nWynik: 2:3\nMapa: https://maps.apple.com/?address=Stadionowa%201%2C%
+ 2020-405%20Lublin
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k08@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🚌 Raków – Motor 2:1 (8. kol.)
+DTSTART;TZID=Europe/Warsaw:20260911T180000
+DTEND;TZID=Europe/Warsaw:20260911T200000
+LOCATION:Stadion Miejski Raków\, Limanowskiego 83\, 42-200 Częstochowa
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 8. kolejka\nRaków Częstochowa – Moto
+ r Lublin\nWyjazd\nStadion: Stadion Miejski Raków\, Limanowskiego 83\, 42-
+ 200 Częstochowa\nWynik: 2:1\nMapa: https://maps.apple.com/?address=Limano
+ wskiego%2083%2C%2042-200%20Cz%C4%99stochowa
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k09@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🏠 Motor – Górnik 0:0 (9. kol.)
+DTSTART;TZID=Europe/Warsaw:20260919T201500
+DTEND;TZID=Europe/Warsaw:20260919T221500
+LOCATION:Motor Lublin Arena\, Stadionowa 1\, 20-405 Lublin
+GEO:51.2324;22.5573
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 9. kolejka\nMotor Lublin – Górnik Zab
+ rze\nMecz u siebie\nStadion: Motor Lublin Arena\, Stadionowa 1\, 20-405 Lu
+ blin\nWynik: 0:0\nMapa: https://maps.apple.com/?address=Stadionowa%201%2C%
+ 2020-405%20Lublin
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k10@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🚌 Radomiak – Motor 2:3 (10. kol.)
+DTSTART;TZID=Europe/Warsaw:20261012T180000
+DTEND;TZID=Europe/Warsaw:20261012T200000
+LOCATION:Stadion im. Braci Czachorów\, Andrzeja Struga 63\, 26-610 Radom
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 10. kolejka\nRadomiak Radom – Motor Lu
+ blin\nWyjazd\nStadion: Stadion im. Braci Czachorów\, Andrzeja Struga 63\,
+  26-610 Radom\nWynik: 2:3\nMapa: https://maps.apple.com/?address=Andrzeja%
+ 20Struga%2063%2C%2026-610%20Radom
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k11@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🏠 Motor – Śląsk 3:2 (11. kol.)
+DTSTART;TZID=Europe/Warsaw:20261017T144500
+DTEND;TZID=Europe/Warsaw:20261017T164500
+LOCATION:Motor Lublin Arena\, Stadionowa 1\, 20-405 Lublin
+GEO:51.2324;22.5573
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 11. kolejka\nMotor Lublin – Śląsk Wr
+ ocław\nMecz u siebie\nStadion: Motor Lublin Arena\, Stadionowa 1\, 20-405
+  Lublin\nWynik: 3:2\nMapa: https://maps.apple.com/?address=Stadionowa%201%
+ 2C%2020-405%20Lublin
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k12@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🏠 Motor – Zagłębie 2:2 (12. kol.)
+DTSTART;TZID=Europe/Warsaw:20261023T180000
+DTEND;TZID=Europe/Warsaw:20261023T200000
+LOCATION:Motor Lublin Arena\, Stadionowa 1\, 20-405 Lublin
+GEO:51.2324;22.5573
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 12. kolejka\nMotor Lublin – Zagłębie
+  Lubin\nMecz u siebie\nStadion: Motor Lublin Arena\, Stadionowa 1\, 20-405
+  Lublin\nWynik: 2:2\nMapa: https://maps.apple.com/?address=Stadionowa%201%
+ 2C%2020-405%20Lublin
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-pp2@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🏠 Motor – Raków 1:1\, k. 1:3 (PP\, 1/16)
+DTSTART;TZID=Europe/Warsaw:20261027T173000
+DTEND;TZID=Europe/Warsaw:20261027T201500
+LOCATION:Motor Lublin Arena\, Stadionowa 1\, 20-405 Lublin
+GEO:51.2324;22.5573
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:STS Puchar Polski – 1/16 finału\nMotor Lublin – Raków Cz
+ ęstochowa\nMecz u siebie\nStadion: Motor Lublin Arena\, Stadionowa 1\, 20
+ -405 Lublin\nWynik: 1:1\, k. 1:3\nAwans Rakowa po rzutach karnych\nMapa: h
+ ttps://maps.apple.com/?address=Stadionowa%201%2C%2020-405%20Lublin
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k13@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🚌 Cracovia – Motor 1:2 (13. kol.)
+DTSTART;TZID=Europe/Warsaw:20261030T180000
+DTEND;TZID=Europe/Warsaw:20261030T200000
+LOCATION:Stadion im. Józefa Piłsudskiego\, Kałuży 1\, 30-111 Kraków
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 13. kolejka\nCracovia – Motor Lublin\n
+ Wyjazd\nStadion: Stadion im. Józefa Piłsudskiego\, Kałuży 1\, 30-111 K
+ raków\nWynik: 1:2\nMapa: https://maps.apple.com/?address=Ka%C5%82u%C5%BCy
+ %201%2C%2030-111%20Krak%C3%B3w
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k14@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🏠 Motor – Wisła Płock 3:2 (14. kol.)
+DTSTART;TZID=Europe/Warsaw:20261106T180000
+DTEND;TZID=Europe/Warsaw:20261106T200000
+LOCATION:Motor Lublin Arena\, Stadionowa 1\, 20-405 Lublin
+GEO:51.2324;22.5573
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 14. kolejka\nMotor Lublin – Wisła Pł
+ ock\nMecz u siebie\nStadion: Motor Lublin Arena\, Stadionowa 1\, 20-405 Lu
+ blin\nWynik: 3:2\nMapa: https://maps.apple.com/?address=Stadionowa%201%2C%
+ 2020-405%20Lublin
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k15@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🚌 Wieczysta – Motor 2:1 (15. kol.)
+DTSTART;TZID=Europe/Warsaw:20261123T190000
+DTEND;TZID=Europe/Warsaw:20261123T210000
+LOCATION:Synerise Arena (Stadion Miejski)\, Reymonta 22\, 30-059 Kraków
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 15. kolejka\nWieczysta Kraków – Motor
+  Lublin\nWyjazd\nStadion: Synerise Arena (Stadion Miejski)\, Reymonta 22\,
+  30-059 Kraków\nWynik: 2:1\nMapa: https://maps.apple.com/?address=Reymont
+ a%2022%2C%2030-059%20Krak%C3%B3w
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k16@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🚌 Wisła Kraków – Motor 1:1 (16. kol.)
+DTSTART;TZID=Europe/Warsaw:20261128T201500
+DTEND;TZID=Europe/Warsaw:20261128T221500
+LOCATION:Synerise Arena (Stadion Miejski)\, Reymonta 22\, 30-059 Kraków
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 16. kolejka\nWisła Kraków – Motor Lu
+ blin\nWyjazd\nStadion: Synerise Arena (Stadion Miejski)\, Reymonta 22\, 30
+ -059 Kraków\nWynik: 1:1\nMapa: https://maps.apple.com/?address=Reymonta%2
+ 022%2C%2030-059%20Krak%C3%B3w
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k17@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🏠 Motor – Lech 2:2 (17. kol.)
+DTSTART;TZID=Europe/Warsaw:20261205T173000
+DTEND;TZID=Europe/Warsaw:20261205T193000
+LOCATION:Motor Lublin Arena\, Stadionowa 1\, 20-405 Lublin
+GEO:51.2324;22.5573
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 17. kolejka\nMotor Lublin – Lech Pozna
+ ń\nMecz u siebie\nStadion: Motor Lublin Arena\, Stadionowa 1\, 20-405 Lub
+ lin\nWynik: 2:2\nMapa: https://maps.apple.com/?address=Stadionowa%201%2C%2
+ 020-405%20Lublin
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k18@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🏠 Motor – Widzew 1:3 (18. kol.)
+DTSTART;TZID=Europe/Warsaw:20261212T173000
+DTEND;TZID=Europe/Warsaw:20261212T193000
+LOCATION:Motor Lublin Arena\, Stadionowa 1\, 20-405 Lublin
+GEO:51.2324;22.5573
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 18. kolejka\nMotor Lublin – Widzew Ł
+ ódź\nMecz u siebie\nStadion: Motor Lublin Arena\, Stadionowa 1\, 20-405 
+ Lublin\nWynik: 1:3\nMapa: https://maps.apple.com/?address=Stadionowa%201%2
+ C%2020-405%20Lublin
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k19@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🚌 Jagiellonia – Motor (19. kol.)
+DTSTART;TZID=Europe/Warsaw:20270201T190000
+DTEND;TZID=Europe/Warsaw:20270201T210000
+LOCATION:Chorten Arena (Stadion Miejski)\, Słoneczna 1\, 15-323 Białystok
+GEO:53.1060;23.1493
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 19. kolejka\nJagiellonia Białystok – 
+ Motor Lublin\nWyjazd\nStadion: Chorten Arena (Stadion Miejski)\, Słoneczn
+ a 1\, 15-323 Białystok\nTV: CANAL+\nMapa: https://maps.apple.com/?address
+ =S%C5%82oneczna%201%2C%2015-323%20Bia%C5%82ystok
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚌 Jagiellonia – Motor (19. kol.)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k20@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🏠 Motor – Pogoń (20. kol.)
+DTSTART;TZID=Europe/Warsaw:20270206T144500
+DTEND;TZID=Europe/Warsaw:20270206T164500
+LOCATION:Motor Lublin Arena\, Stadionowa 1\, 20-405 Lublin
+GEO:51.2324;22.5573
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 20. kolejka\nMotor Lublin – Pogoń Szc
+ zecin\nMecz u siebie\nStadion: Motor Lublin Arena\, Stadionowa 1\, 20-405 
+ Lublin\nTV: CANAL+ Sport 3\nMapa: https://maps.apple.com/?address=Stadiono
+ wa%201%2C%2020-405%20Lublin
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏠 Motor – Pogoń (20. kol.)
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k21@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🚌 GKS Katowice – Motor (21. kol.\, godz. orient.)
+DTSTART;TZID=Europe/Warsaw:20270213T153000
+DTEND;TZID=Europe/Warsaw:20270213T173000
+LOCATION:Arena Katowice\, Nowa Bukowa 1\, 40-803 Katowice
+GEO:50.2514;18.9751
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 21. kolejka\nGKS Katowice – Motor Lubl
+ in\nWyjazd\nStadion: Arena Katowice\, Nowa Bukowa 1\, 40-803 Katowice\nGod
+ zina orientacyjna\nMapa: https://maps.apple.com/?address=Nowa%20Bukowa%201
+ %2C%2040-803%20Katowice
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚌 GKS Katowice – Motor (21. kol.\, godz. orient.)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k22@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🏠 Motor – Korona (22. kol.\, godz. orient.)
+DTSTART;TZID=Europe/Warsaw:20270220T153000
+DTEND;TZID=Europe/Warsaw:20270220T173000
+LOCATION:Motor Lublin Arena\, Stadionowa 1\, 20-405 Lublin
+GEO:51.2324;22.5573
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 22. kolejka\nMotor Lublin – Korona Kie
+ lce\nMecz u siebie\nStadion: Motor Lublin Arena\, Stadionowa 1\, 20-405 Lu
+ blin\nGodzina orientacyjna\nMapa: https://maps.apple.com/?address=Stadiono
+ wa%201%2C%2020-405%20Lublin
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏠 Motor – Korona (22. kol.\, godz. orient.)
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k23@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🚌 Piast – Motor (23. kol.\, godz. orient.)
+DTSTART;TZID=Europe/Warsaw:20270227T153000
+DTEND;TZID=Europe/Warsaw:20270227T173000
+LOCATION:Stadion Miejski im. Piotra Wieczorka\, Okrzei 20\, 44-100 Gliwice
+GEO:50.3066;18.6959
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 23. kolejka\nPiast Gliwice – Motor Lub
+ lin\nWyjazd\nStadion: Stadion Miejski im. Piotra Wieczorka\, Okrzei 20\, 4
+ 4-100 Gliwice\nGodzina orientacyjna\nMapa: https://maps.apple.com/?address
+ =Okrzei%2020%2C%2044-100%20Gliwice
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚌 Piast – Motor (23. kol.\, godz. orient.)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k24@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🚌 Legia – Motor (24. kol.\, godz. orient.)
+DTSTART;TZID=Europe/Warsaw:20270306T153000
+DTEND;TZID=Europe/Warsaw:20270306T173000
+LOCATION:Stadion Legii Warszawa\, Łazienkowska 3\, 00-449 Warszawa
+GEO:52.2204;21.0407
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 24. kolejka\nLegia Warszawa – Motor Lu
+ blin\nWyjazd\nStadion: Stadion Legii Warszawa\, Łazienkowska 3\, 00-449 W
+ arszawa\nGodzina orientacyjna\nMapa: https://maps.apple.com/?address=%C5%8
+ 1azienkowska%203%2C%2000-449%20Warszawa
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚌 Legia – Motor (24. kol.\, godz. orient.)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k25@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🏠 Motor – Raków (25. kol.\, godz. orient.)
+DTSTART;TZID=Europe/Warsaw:20270313T153000
+DTEND;TZID=Europe/Warsaw:20270313T173000
+LOCATION:Motor Lublin Arena\, Stadionowa 1\, 20-405 Lublin
+GEO:51.2324;22.5573
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 25. kolejka\nMotor Lublin – Raków Cz
+ ęstochowa\nMecz u siebie\nStadion: Motor Lublin Arena\, Stadionowa 1\, 20
+ -405 Lublin\nGodzina orientacyjna\nMapa: https://maps.apple.com/?address=S
+ tadionowa%201%2C%2020-405%20Lublin
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏠 Motor – Raków (25. kol.\, godz. orient.)
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k26@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🚌 Górnik – Motor (26. kol.\, godz. orient.)
+DTSTART;TZID=Europe/Warsaw:20270320T153000
+DTEND;TZID=Europe/Warsaw:20270320T173000
+LOCATION:Arena Zabrze im. Ernesta Pohla\, Roosevelta 81\, 41-800 Zabrze
+GEO:50.2963;18.7684
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 26. kolejka\nGórnik Zabrze – Motor Lu
+ blin\nWyjazd\nStadion: Arena Zabrze im. Ernesta Pohla\, Roosevelta 81\, 41
+ -800 Zabrze\nGodzina orientacyjna\nMapa: https://maps.apple.com/?address=R
+ oosevelta%2081%2C%2041-800%20Zabrze
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚌 Górnik – Motor (26. kol.\, godz. orient.)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k27@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🏠 Motor – Radomiak (27. kol.\, godz. orient.)
+DTSTART;TZID=Europe/Warsaw:20270403T153000
+DTEND;TZID=Europe/Warsaw:20270403T173000
+LOCATION:Motor Lublin Arena\, Stadionowa 1\, 20-405 Lublin
+GEO:51.2324;22.5573
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 27. kolejka\nMotor Lublin – Radomiak R
+ adom\nMecz u siebie\nStadion: Motor Lublin Arena\, Stadionowa 1\, 20-405 L
+ ublin\nGodzina orientacyjna\nMapa: https://maps.apple.com/?address=Stadion
+ owa%201%2C%2020-405%20Lublin
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏠 Motor – Radomiak (27. kol.\, godz. orient.)
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k28@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🚌 Śląsk – Motor (28. kol.\, godz. orient.)
+DTSTART;TZID=Europe/Warsaw:20270410T153000
+DTEND;TZID=Europe/Warsaw:20270410T173000
+LOCATION:Tarczyński Arena\, al. Śląska 1\, 54-118 Wrocław
+GEO:51.1412;16.9438
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 28. kolejka\nŚląsk Wrocław – Motor 
+ Lublin\nWyjazd\nStadion: Tarczyński Arena\, al. Śląska 1\, 54-118 Wroc
+ ław\nGodzina orientacyjna\nMapa: https://maps.apple.com/?address=al.%20%C
+ 5%9Al%C4%85ska%201%2C%2054-118%20Wroc%C5%82aw
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚌 Śląsk – Motor (28. kol.\, godz. orient.)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k29@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🚌 Zagłębie – Motor (29. kol.\, godz. orient.)
+DTSTART;TZID=Europe/Warsaw:20270417T153000
+DTEND;TZID=Europe/Warsaw:20270417T173000
+LOCATION:KGHM Zagłębie Arena\, Marii Skłodowskiej-Curie 98\, 59-300 Lubi
+ n
+GEO:51.4140;16.1982
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 29. kolejka\nZagłębie Lubin – Motor 
+ Lublin\nWyjazd\nStadion: KGHM Zagłębie Arena\, Marii Skłodowskiej-Curie
+  98\, 59-300 Lubin\nGodzina orientacyjna\nMapa: https://maps.apple.com/?ad
+ dress=Marii%20Sk%C5%82odowskiej-Curie%2098%2C%2059-300%20Lubin
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚌 Zagłębie – Motor (29. kol.\, godz. orient.)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k30@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🏠 Motor – Cracovia (30. kol.\, godz. orient.)
+DTSTART;TZID=Europe/Warsaw:20270423T153000
+DTEND;TZID=Europe/Warsaw:20270423T173000
+LOCATION:Motor Lublin Arena\, Stadionowa 1\, 20-405 Lublin
+GEO:51.2324;22.5573
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 30. kolejka\nMotor Lublin – Cracovia\n
+ Mecz u siebie\nStadion: Motor Lublin Arena\, Stadionowa 1\, 20-405 Lublin\
+ nGodzina orientacyjna\nUwaga: część źródeł podaje sobotę\, 24 kwiet
+ nia.\nMapa: https://maps.apple.com/?address=Stadionowa%201%2C%2020-405%20L
+ ublin
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏠 Motor – Cracovia (30. kol.\, godz. orient.)
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k31@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🚌 Wisła Płock – Motor (31. kol.\, godz. orient.)
+DTSTART;TZID=Europe/Warsaw:20270430T153000
+DTEND;TZID=Europe/Warsaw:20270430T173000
+LOCATION:Orlen Stadion im. Kazimierza Górskiego\, Łukasiewicza 34\, 09-40
+ 0 Płock
+GEO:52.5620;19.6841
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 31. kolejka\nWisła Płock – Motor Lub
+ lin\nWyjazd\nStadion: Orlen Stadion im. Kazimierza Górskiego\, Łukasiewi
+ cza 34\, 09-400 Płock\nGodzina orientacyjna\nUwaga: terminarz ramowy poda
+ je sobotę\, 1 maja.\nMapa: https://maps.apple.com/?address=%C5%81ukasiewi
+ cza%2034%2C%2009-400%20P%C5%82ock
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚌 Wisła Płock – Motor (31. kol.\, godz. orient.)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k32@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🏠 Motor – Wieczysta (32. kol.\, godz. orient.)
+DTSTART;TZID=Europe/Warsaw:20270508T153000
+DTEND;TZID=Europe/Warsaw:20270508T173000
+LOCATION:Motor Lublin Arena\, Stadionowa 1\, 20-405 Lublin
+GEO:51.2324;22.5573
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 32. kolejka\nMotor Lublin – Wieczysta 
+ Kraków\nMecz u siebie\nStadion: Motor Lublin Arena\, Stadionowa 1\, 20-40
+ 5 Lublin\nGodzina orientacyjna\nMapa: https://maps.apple.com/?address=Stad
+ ionowa%201%2C%2020-405%20Lublin
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏠 Motor – Wieczysta (32. kol.\, godz. orient.)
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k33@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🏠 Motor – Wisła Kraków (33. kol.\, godz. orient.)
+DTSTART;TZID=Europe/Warsaw:20270515T153000
+DTEND;TZID=Europe/Warsaw:20270515T173000
+LOCATION:Motor Lublin Arena\, Stadionowa 1\, 20-405 Lublin
+GEO:51.2324;22.5573
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 33. kolejka\nMotor Lublin – Wisła Kra
+ ków\nMecz u siebie\nStadion: Motor Lublin Arena\, Stadionowa 1\, 20-405 L
+ ublin\nGodzina orientacyjna\nMapa: https://maps.apple.com/?address=Stadion
+ owa%201%2C%2020-405%20Lublin
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏠 Motor – Wisła Kraków (33. kol.\, godz. orient.)
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:motorlublin-2627-k34@motorlublin.eu
+DTSTAMP:20261226T130024Z
+LAST-MODIFIED:20261226T130024Z
+SEQUENCE:2
+SUMMARY:🚌 Lech – Motor (34. kol.\, godz. orient.)
+DTSTART;TZID=Europe/Warsaw:20270522T153000
+DTEND;TZID=Europe/Warsaw:20270522T173000
+LOCATION:Enea Stadion\, Bułgarska 17\, 60-320 Poznań
+GEO:52.3975;16.8578
+URL:https://motorlublin.eu/en/terminarz
+DESCRIPTION:PKO BP Ekstraklasa – 34. kolejka (ostatnia)\nLech Poznań –
+  Motor Lublin\nWyjazd\nStadion: Enea Stadion\, Bułgarska 17\, 60-320 Pozn
+ ań\nGodzina orientacyjna\nMapa: https://maps.apple.com/?address=Bu%C5%82g
+ arska%2017%2C%2060-320%20Pozna%C5%84
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🚌 Lech – Motor (34. kol.\, godz. orient.)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
