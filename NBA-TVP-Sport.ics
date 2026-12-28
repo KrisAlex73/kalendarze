@@ -37,21 +37,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-tvpsport-202627-03@kalendarz
-DTSTAMP:20261226T134208Z
+DTSTAMP:20261228T171016Z
+SEQUENCE:1
 DTSTART:20261227T203000Z
 DTEND:20261227T230000Z
-SUMMARY:🏀 Houston Rockets – Oklahoma City Thunder
+SUMMARY:🏀 Houston Rockets – Oklahoma City Thunder 102:119
 LOCATION:TVP Sport
-DESCRIPTION:Transmisja: TVP Sport\, TVPSPORT.PL i aplikacja TVP Sport. Pl
- an może się zmienić.
+DESCRIPTION:Wynik: 102:119\nTransmisja: TVP Sport\, TVPSPORT.PL i aplikac
+ ja TVP Sport. Plan może się zmienić.
 URL:https://sport.tvp.pl/95842114/nba-202627-jakie-mecze-pokazemy-w-tvp-p
  lan-transmisji
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Houston Rockets – Oklahoma City Thunder za 30 minut
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-tvpsport-202627-04@kalendarz
