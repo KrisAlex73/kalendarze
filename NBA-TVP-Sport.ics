@@ -51,21 +51,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-tvpsport-202627-04@kalendarz
-DTSTAMP:20261226T134208Z
+DTSTAMP:20270101T171011Z
+SEQUENCE:1
 DTSTART:20261231T180000Z
 DTEND:20261231T203000Z
-SUMMARY:🏀 Charlotte Hornets – San Antonio Spurs
+SUMMARY:🏀 Charlotte Hornets – San Antonio Spurs 93:115
 LOCATION:TVP Sport
-DESCRIPTION:Transmisja: TVP Sport\, TVPSPORT.PL i aplikacja TVP Sport. Pl
- an może się zmienić.
+DESCRIPTION:Wynik: 93:115\nTransmisja: TVP Sport\, TVPSPORT.PL i aplikacj
+ a TVP Sport. Plan może się zmienić.
 URL:https://sport.tvp.pl/95842114/nba-202627-jakie-mecze-pokazemy-w-tvp-p
  lan-transmisji
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Charlotte Hornets – San Antonio Spurs za 30 minut
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nba-tvpsport-202627-05@kalendarz
